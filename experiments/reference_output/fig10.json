@@ -1,0 +1,67 @@
+{
+ "10a": {
+  "500": {
+   "trails": 966.2293125984886,
+   "trails_decoupled": 2360.18393248298
+  },
+  "1000": {
+   "trails": 3057.4478353257614,
+   "trails_decoupled": 4452.157076239153
+  },
+  "2000": {
+   "trails": 8364.884880780306,
+   "trails_decoupled": 9761.723254918184
+  },
+  "4000": {
+   "trails": 17104.758971689396,
+   "trails_decoupled": 18505.904744623356
+  }
+ },
+ "10b": {
+  "frappe": {
+   "rows": 202027,
+   "batch_size": 32,
+   "first_batch_seconds": [
+    0.006388664245605469,
+    0.0055768489837646484,
+    0.008278369903564453,
+    0.008306264877319336,
+    0.008321523666381836
+   ],
+   "with_cache_service": 0.008278369903564453,
+   "rows_loaded_without_cache": 202027,
+   "scaled": false,
+   "without_cache_service": 4.522941827774048
+  },
+  "uci_diabetes": {
+   "rows": 81412,
+   "batch_size": 32,
+   "first_batch_seconds": [
+    0.011940717697143555,
+    0.011578083038330078,
+    0.01196908950805664,
+    0.012106895446777344,
+    0.009788274765014648
+   ],
+   "with_cache_service": 0.011940717697143555,
+   "rows_loaded_without_cache": 81412,
+   "scaled": false,
+   "without_cache_service": 4.068594217300415
+  },
+  "criteo": {
+   "rows": 33003326,
+   "batch_size": 32,
+   "first_batch_seconds": [
+    0.010111808776855469,
+    0.010905265808105469,
+    0.010789871215820312,
+    0.010626077651977539,
+    0.010871410369873047
+   ],
+   "with_cache_service": 0.010789871215820312,
+   "rows_loaded_without_cache": 33003326,
+   "scaled": false,
+   "without_cache_service": 1392.941626548767
+  }
+ }
+}

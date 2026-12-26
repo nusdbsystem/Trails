@@ -1,0 +1,20 @@
+{
+ "same_sign": [
+  "NASWOT",
+  "NTKCond",
+  "SynFlow",
+  "JacFlow"
+ ],
+ "average_rank": {
+  "NASWOT": 2.7142857142857144,
+  "NTKCond": 3.857142857142857,
+  "SynFlow": 2.2857142857142856,
+  "JacFlow": 1.1428571428571428
+ },
+ "average_rank_two_decimals": {
+  "NASWOT": 2.5714285714285716,
+  "NTKCond": 3.857142857142857,
+  "SynFlow": 2.2857142857142856,
+  "JacFlow": 1.0
+ }
+}

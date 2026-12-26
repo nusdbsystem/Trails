@@ -1,0 +1,14 @@
+.idea/
+.DS_Store
+__pycache__/
+*.log
+logs_*/
+log_*/
+trails_log_folder/
+/venv/
+
+# Rust build
+/pg_extension/target/
+
+# what the experiments write (the files measured in PostgreSQL are kept, in experiments/measured/)
+/experiments/out/

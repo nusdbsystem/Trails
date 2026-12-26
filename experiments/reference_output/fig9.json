@@ -1,0 +1,45 @@
+{
+ "9a": {
+  "criteo": {
+   "cpu_only": 13683.655568181817,
+   "gpu_only": 4664.323973684211,
+   "hybrid": 4773.655568181818,
+   "gpu_time_saved": 1.2438197263157895
+  },
+  "frappe": {
+   "cpu_only": 185.3998110265732,
+   "gpu_only": 104.61668571428572,
+   "hybrid": 115.73371875,
+   "gpu_time_saved": 1.2454367346938777
+  },
+  "uci_diabetes": {
+   "cpu_only": 85.00324429736843,
+   "gpu_only": 33.31453846153846,
+   "hybrid": 43.55857894736842,
+   "gpu_time_saved": 1.5864065934065934
+  }
+ },
+ "9b": {
+  "criteo": {
+   "target": 80.3,
+   "training_based": 32499.999999999996,
+   "trails": 10125,
+   "trails_budget": 12059.728380672952,
+   "reduced_by": 3.209876543209876
+  },
+  "frappe": {
+   "target": 98.0,
+   "training_based": 1685.6000000000013,
+   "trails": 156.79999999999998,
+   "trails_budget": 210.03959697994685,
+   "reduced_by": 10.750000000000009
+  },
+  "uci_diabetes": {
+   "target": 67.1,
+   "training_based": 2601.2000000000908,
+   "trails": 84.0,
+   "trails_budget": 175.88804641982048,
+   "reduced_by": 30.96666666666775
+  }
+ }
+}
