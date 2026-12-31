@@ -20,7 +20,7 @@ The `Dockerfile` builds everything from public parts. The ready-made image was b
 | PyTorch | 1.8.1, CPU build | `https://download.pytorch.org/whl/torch_stable.html` |
 | Other Python packages | as in `model_selection/requirements.txt` | PyPI |
 | The extension `pg_extension` | 0.1.0 | `pg_extension/` of this repository, compiled during the build |
-| The benchmark data, Frappe and Diabetes | – | `exp_data/`, unpacked from `trails_exp_data.tar.gz` |
+| The benchmark data, Frappe and Diabetes | – | `exp_data/`, unpacked from `trails_exp_data.tar.gz` and `nas_bench_tabular.tar.gz` |
 
 The official `postgres` image is not used. The extension is compiled against the PostgreSQL it runs in and runs
 Python 3.8 inside the server, so the container builds its own PostgreSQL on Ubuntu 20.04. This is the setup the
@@ -37,8 +37,10 @@ is one row: the label, then one `feature id:value` pair per column.
 | Diabetes | 43 | 81,412 / 10,177 / 10,177 | `trails_exp_data.tar.gz`; from `data/uci_diabetes/` of https://github.com/nusdbsystem/ARM-Net |
 | Criteo | 39 | 33,003,326 / 8,250,124 / 4,587,167 | `criteo.zip` (15 GB unpacked) from the data links in the README of https://github.com/WeiyuCheng/AFN-AAAI-20 |
 
-`trails_exp_data.tar.gz` is on the release page that the [README](../README.md) links to. Unpacked
-next to the repository it gives the folder `exp_data/`, which the container expects there:
+`trails_exp_data.tar.gz` is on the release page that the [README](../README.md) links to, and
+`nas_bench_tabular.tar.gz` on that of [NAS-Bench-Tabular](https://github.com/NLGithubWP/NAS-Bench-Tabular).
+Unpacked next to the repository with the commands of the README, they give the folder `exp_data/`, which the
+container expects there:
 
 ```
 <folder>/

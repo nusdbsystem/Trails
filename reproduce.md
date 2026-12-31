@@ -38,12 +38,15 @@ says how to add it.
 
 ### 1.2 Building the image yourself
 
-Download `trails_exp_data.tar.gz` (0.5 GB) from the [release page][release] into the folder that
-holds this repository, and unpack it there:
+Two archives go into the folder that holds this repository: `trails_exp_data.tar.gz` (0.2 GB) from the
+[release page][release], and `nas_bench_tabular.tar.gz` (0.3 GB) from
+[NAS-Bench-Tabular](https://github.com/NLGithubWP/NAS-Bench-Tabular). Download and unpack them there:
 
 ```bash
 wget https://github.com/nusdbsystem/Trails/releases/download/v1.0/trails_exp_data.tar.gz
+wget https://github.com/NLGithubWP/NAS-Bench-Tabular/releases/download/v1.0/nas_bench_tabular.tar.gz
 tar -xzf trails_exp_data.tar.gz
+tar -xzf nas_bench_tabular.tar.gz -C exp_data/benchmark --strip-components=1
 ```
 
 This gives:
@@ -52,11 +55,13 @@ This gives:
 <folder>/
     Trails/                              this repository
     trails_exp_data.tar.gz
-    exp_data/                            unpacked from the archive
+    nas_bench_tabular.tar.gz
+    exp_data/                            unpacked from the two archives
         benchmark/                       scores and training results of every model (0.5 GB); docs/benchmark_data.md describes the files
             scores/                      training-free scores of each model
             trained/                     accuracy or AUC and time of each model after each epoch
             architectures/               the architecture of each NAS-Bench-201 model
+                                         (the files mlp_sp_* of scores/ and trained/ are NAS-Bench-Tabular)
         data/
             frappe/{train,valid,test}.libsvm
             uci_diabetes/{train,valid,test}.libsvm
@@ -80,7 +85,7 @@ This is the image of 1.1: the data is at `/project/exp_data` and the repository 
 ### 1.3 Without Docker
 
 Everything except Fig. 10b and Fig. 11 is computed from the benchmark data and needs no database. Unpack
-`trails_exp_data.tar.gz` as in 1.2, then:
+the two archives as in 1.2, then:
 
 ```bash
 cd Trails

@@ -7,6 +7,9 @@ scored once with the training-free metrics and trained once, and the results wer
 Everything else (search runs, figures) is computed from these files by the scripts of the repository;
 the search runs of the filtering phase are kept in `filter_traces/` because many experiments read them.
 
+The files `mlp_sp_*` of `scores/` and `trained/` are
+[NAS-Bench-Tabular](https://github.com/NLGithubWP/NAS-Bench-Tabular), which has a repository and an archive of its own.
+
 All files are NumPy archives. `src/benchmark/store.py` reads and writes them; without the repository:
 
 ```python

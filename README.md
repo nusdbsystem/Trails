@@ -48,12 +48,15 @@ image does not change when the code does), Criteo (15 GB; [`reproduce.md`](repro
 
 ### Or build it yourself
 
-Download `trails_exp_data.tar.gz` (0.5 GB: the benchmark data, Frappe and Diabetes) from the same release page
-into the folder that will hold the repository. Then:
+Two downloads go into the folder that will hold the repository: `trails_exp_data.tar.gz` (0.2 GB: the image
+benchmarks, Frappe and Diabetes) from the same release page, and `nas_bench_tabular.tar.gz` (0.3 GB: the scores and
+training results of the tabular models) from [NAS-Bench-Tabular](https://github.com/NLGithubWP/NAS-Bench-Tabular). Then:
 
 ```bash
 wget https://github.com/nusdbsystem/Trails/releases/download/v1.0/trails_exp_data.tar.gz
+wget https://github.com/NLGithubWP/NAS-Bench-Tabular/releases/download/v1.0/nas_bench_tabular.tar.gz
 tar -xzf trails_exp_data.tar.gz                            # gives exp_data/
+tar -xzf nas_bench_tabular.tar.gz -C exp_data/benchmark --strip-components=1
 git clone https://github.com/nusdbsystem/Trails.git && cd Trails
 docker build -t trails:release -f docker/Dockerfile --build-context exp_data=../exp_data .
 ```

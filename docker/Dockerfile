@@ -3,7 +3,7 @@
 # data, and Frappe and Diabetes as files and as tables. The code of the repository is not in the image: a
 # container gets it with git clone, so the image changes only with the extension, the packages or the data.
 #
-# Build it in the repository folder, with exp_data/ (the unpacked trails_exp_data.tar.gz) next to the repository:
+# Build it in the repository folder, with exp_data/ (unpacked as README.md of the repository says) next to it:
 #
 #     docker build -t trails:release -f docker/Dockerfile --build-context exp_data=../exp_data .
 #
